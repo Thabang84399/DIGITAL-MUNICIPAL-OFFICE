@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Municipal Office | Home</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; padding: 20px; }
+        .container { max-width: 500px; margin: 0 auto; background-color: white; border-radius: 15px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .status-bar { background-color: #f8f9fa; padding: 10px 15px; font-size: 14px; display: flex; justify-content: space-between; border-bottom: 1px solid #e0e0e0; }
+        .header { background-color: #0066b3; color: white; padding: 15px; text-align: center; }
+        .header h1 { font-size: 20px; }
+        .balance-card { background: linear-gradient(135deg, #0066b3, #004d80); color: white; margin: 15px; padding: 20px; border-radius: 12px; }
+        .balance-amount { font-size: 32px; font-weight: bold; margin: 10px 0; }
+        .primary-btn { background-color: #4caf50; color: white; padding: 15px; text-align: center; margin: 15px; border-radius: 10px; font-weight: bold; font-size: 16px; cursor: pointer; border: none; width: calc(100% - 30px); }
+        .secondary-btn { background-color: #f0f0f0; color: #333; padding: 12px; text-align: center; margin: 15px; border-radius: 10px; font-weight: bold; cursor: pointer; border: none; width: calc(100% - 30px); }
+        .requests-section { margin: 15px; padding: 15px; background-color: #f9f9f9; border-radius: 10px; }
+        .bottom-nav { display: flex; justify-content: space-around; padding: 12px; background-color: white; border-top: 1px solid #e0e0e0; margin-top: 10px; }
+        .nav-item { text-align: center; color: #666; font-size: 12px; }
+        .nav-item.active { color: #0066b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-bar">
+            <span>📱 09:41</span>
+            <span>🔋 87%</span>
+        </div>
+        
+        <div class="header">
+            <h1>DIGITAL MUNICIPAL OFFICE</h1>
+        </div>
+        
+        <div class="balance-card">
+            <div>ACCOUNT BALANCE</div>
+            <div class="balance-amount">R 1,245.80</div>
+            <div class="due-date">Due: 15 April 2026</div>
+        </div>
+        
+        <button class="primary-btn" onclick="location.href='/submit-reading/'">
+            SUBMIT METER READING
+        </button>
+        
+        <button class="secondary-btn" onclick="location.href='/requests/new/'">
+            LOG NEW SERVICE REQUEST
+        </button>
+        
+        <div class="requests-section">
+            <strong>SERVICE REQUESTS</strong>
+            <div>No open requests</div>
+            <button class="secondary-btn" style="margin: 10px 0 0 0;" onclick="location.href='/requests/'">
+                VIEW ALL REQUESTS
+            </button>
+        </div>
+        
+        <div class="bottom-nav">
+            <div class="nav-item active">🏠<br>Home</div>
+            <div class="nav-item">📸<br>Reading</div>
+            <div class="nav-item">📋<br>Requests</div>
+            <div class="nav-item">👤<br>Account</div>
+        </div>
+    </div>
+</body>
+</html>
